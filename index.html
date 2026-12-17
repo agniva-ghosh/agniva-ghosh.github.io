@@ -9,7 +9,7 @@
 <style>
 *{box-sizing:border-box}
 :root{color-scheme:dark;--bg:#000;--ink:#f5f5f7;--copy:#c6c6ca;--links-idle:#c7c7cc;--blue:#507bff;--link:#80a5ff;--line:#303033;--muted:#a1a1a6;--glass:rgba(0,0,0,.84);background:var(--bg);color:var(--ink);font:18px/1.55 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:-.012em;-webkit-font-smoothing:antialiased}
-body{margin:auto;width:min(860px,89%)}
+body{--gutter:clamp(16px,3vw,48px);margin:0;width:100%;padding-inline:var(--gutter)}
 a{color:var(--link);text-decoration:none;text-underline-offset:4px}
 a:hover{color:var(--ink);text-decoration:underline}
 :focus-visible{outline:2px solid var(--link);outline-offset:5px}
@@ -18,7 +18,7 @@ nav a{color:var(--links-idle);padding:18px 0 16px;border-bottom:3px solid transp
 nav a[href^="mailto"]{margin-left:auto;display:flex;align-items:center;gap:9px}
 nav i{font-size:17px}
 nav a:hover,body:not(:has(article:target)) .about,body:has(#index:target) .about,body:has(#cv:target) .cv,body:has(:is(#research,#a370,#irtysh):target) .research{color:var(--ink);text-decoration:none}
-article{display:none;scroll-margin-top:62px;padding:clamp(42px,6.8vh,76px) 0 88px;max-width:688px;margin-inline:auto;overflow-wrap:anywhere}
+article{display:none;scroll-margin-top:62px;padding:clamp(42px,6.8vh,76px) 0 88px;width:100%;overflow-wrap:anywhere}
 :root:not(.enhanced) article:target,:root:not(.enhanced) body:not(:has(article:target)) #index{display:block}
 h1,h2,h3,p,figure,ul{margin:0}
 h1,h2,h3{line-height:1.12;letter-spacing:-.039em;text-wrap:balance}
@@ -161,8 +161,8 @@ article p,article li{text-wrap:pretty}
 .enhanced main article:not(.current):not(.leaving){display:none}
 .enhanced main article.current{display:block}
 .enhanced main article.leaving{
-  display:block;position:fixed;top:var(--previous-top);left:0;right:0;
-  width:min(860px,89%);margin-inline:auto;pointer-events:none;user-select:none;
+  display:block;position:fixed;top:var(--previous-top);inset-inline:var(--gutter);
+  width:auto;pointer-events:none;user-select:none;
 }
 
 @media (prefers-reduced-motion:no-preference){
