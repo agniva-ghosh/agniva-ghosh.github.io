@@ -8,16 +8,16 @@
 <meta name="theme-color" content="#0b0d11">
 <style>
 *{box-sizing:border-box}
-:root{color-scheme:dark;--blue:#4169e1;--link:#87a6ff;--line:#292d36;--muted:#a7afbf;background:#0b0d11;color:#fafafa;font:18px/1.6 Helvetica,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+:root{color-scheme:dark;--bg:#0b0d11;--ink:#fafafa;--copy:#dfe2e9;--links-idle:#c5c9d1;--blue:#4169e1;--link:#87a6ff;--line:#292d36;--muted:#a7afbf;background:var(--bg);color:var(--ink);font:18px/1.6 Helvetica,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
 body{margin:auto;width:min(740px,88%)}
 a{color:var(--link);text-decoration:none;text-underline-offset:4px}
-a:hover{color:white;text-decoration:underline}
+a:hover{color:var(--ink);text-decoration:underline}
 :focus-visible{outline:2px solid var(--link);outline-offset:5px}
-nav{display:flex;gap:clamp(16px,4vw,36px);align-items:center;position:sticky;top:0;background:#0b0d11;border-bottom:1px solid var(--line);z-index:2;font-size:16px}
-nav a{color:#c5c9d1;padding:23px 0 20px;border-bottom:3px solid transparent}
-nav a:last-child{margin-left:auto;display:flex;align-items:center;gap:9px}
+nav{display:flex;gap:clamp(16px,4vw,36px);align-items:center;position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:2;font-size:16px}
+nav a{color:var(--links-idle);padding:23px 0 20px;border-bottom:3px solid transparent}
+nav a[href^="mailto"]{margin-left:auto;display:flex;align-items:center;gap:9px}
 nav i{font-size:17px}
-nav a:hover,body:not(:has(article:target)) .about,body:has(#index:target) .about,body:has(#cv:target) .cv,body:has(:is(#research,#a370,#irtysh):target) .research{color:white;text-decoration:none}
+nav a:hover,body:not(:has(article:target)) .about,body:has(#index:target) .about,body:has(#cv:target) .cv,body:has(:is(#research,#a370,#irtysh):target) .research{color:var(--ink);text-decoration:none}
 article{display:none;scroll-margin-top:76px;padding:clamp(44px,8vh,86px) 0 80px;overflow-wrap:anywhere}
 article:target,body:not(:has(article:target)) #index{display:block}
 h1,h2,h3,p,figure,ul{margin:0}
@@ -25,23 +25,23 @@ h1,h2,h3{line-height:1.12;letter-spacing:-.039em;text-wrap:balance}
 h1{font-size:clamp(36px,6vw,54px);margin-bottom:30px}
 h2,summary{font-size:24px;font-weight:bold;letter-spacing:-.025em;border-top:1px solid var(--line);padding-top:26px;margin:42px 0 20px}
 h3{font-size:19px;letter-spacing:-.015em;margin:8px 0 10px}
-p,li{color:#dfe2e9}
+p,li{color:var(--copy)}
 p+p,p+ul,ul+p{margin-top:18px}
 li+li{margin-top:10px}
 ul{padding-left:20px}
 li::marker{color:var(--link)}
 small,figcaption,.sub{display:block;font-size:15px;line-height:1.5;color:var(--muted)}
 small{margin-top:28px}
-strong,b{color:#fff}
+strong,b{color:var(--ink)}
 .intro{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:36px}
 .intro img{width:clamp(100px,20vw,148px);aspect-ratio:1;border-radius:50%;object-fit:cover}
 .intro h1{font-size:clamp(36px,7.2vw,68px);letter-spacing:-.06em;margin:0 0 12px}
-.intro p{font-size:clamp(18px,2.7vw,23px);color:#fff;line-height:1.3;letter-spacing:-.02em}
+.intro p{font-size:clamp(18px,2.7vw,23px);color:var(--ink);line-height:1.3;letter-spacing:-.02em}
 .intro .sub{margin-top:8px}
 #index{padding-top:clamp(64px,12vh,144px)}
 #index>p{font-size:clamp(18px,2.5vw,21px);line-height:1.58;letter-spacing:-.012em;max-width:62ch;text-wrap:pretty}
 .profiles{display:flex;flex-wrap:wrap;gap:4px 26px;margin-top:34px;padding-top:16px;border-top:1px solid var(--line)}
-.profiles a,.degree{display:flex;align-items:center;gap:9px;font-size:16px;min-height:44px;color:#f4f6fa}
+.profiles a,.degree{display:flex;align-items:center;gap:9px;font-size:16px;min-height:44px;color:var(--ink)}
 .profiles i{font-size:22px;color:var(--link)}
 .profiles a:hover{color:var(--link)}
 .degree{gap:16px;margin:18px 0;font-size:17px}
@@ -61,7 +61,7 @@ details:first-of-type{margin-top:38px}
 figure{margin:30px 0}
 figure img{display:block;max-width:100%;height:auto;background:white}
 figcaption{margin-top:10px}
-@media(max-width:600px){:root{font-size:17px}nav{font-size:15px;gap:20px}nav a{padding:17px 0 14px}nav a span{display:none}nav a:last-child{justify-content:center;width:38px}.intro{align-items:flex-start;margin-bottom:28px;gap:8px}.intro img{width:21vw}.intro .sub{font-size:14px}.profiles{gap:0 16px}.profiles a{font-size:14px;gap:6px}.profiles i{font-size:18px}#index{padding-top:52px}.degree{flex-wrap:wrap;gap:10px}.degree div{flex:1;min-width:150px}}
+@media(max-width:600px){:root{font-size:17px}nav{font-size:15px;gap:20px}nav a{padding:17px 0 14px}nav a span{display:none}nav a[href^="mailto"]{justify-content:center;width:38px}.intro{align-items:flex-start;margin-bottom:28px;gap:8px}.intro img{width:21vw}.intro .sub{font-size:14px}.profiles{gap:0 16px}.profiles a{font-size:14px;gap:6px}.profiles i{font-size:18px}#index{padding-top:52px}.degree{flex-wrap:wrap;gap:10px}.degree div{flex:1;min-width:150px}}
 @media(max-width:375px){.intro h1{font-size:32px}.intro p{font-size:16px}nav{gap:15px}.profiles{gap:0 12px}}
 nav{--gap:clamp(16px,4vw,36px);gap:var(--gap);--about:2.61em;--cv:3.56em;--research:4.23em;--at:0px;--size:var(--about)}
 @media(max-width:600px){nav{--gap:20px}}
@@ -70,7 +70,7 @@ nav::after{content:"";pointer-events:none;position:absolute;bottom:0;left:0;heig
 body:has(#cv:target) nav{--at:calc(var(--about) + var(--gap));--size:var(--cv)}
 body:has(:is(#research,#a370,#irtysh):target) nav{--at:calc(var(--about) + var(--cv) + var(--gap) * 2);--size:var(--research)}
 nav a{position:relative}
-nav a:hover{color:#fff;text-decoration:none}
+nav a:hover{color:var(--ink);text-decoration:none}
 nav a:active{color:var(--link)}
 main{overflow-x:clip;overflow-clip-margin:9px}
 article:focus{outline:none}
@@ -99,12 +99,48 @@ article:focus{outline:none}
 .schools a:first-child img{width:clamp(60px,16vw,76px)}
 .schools a:hover{box-shadow:0 0 0 2px var(--blue)}
 #index .profiles{margin-top:26px}
+
+:root:has(#light-mode:checked){
+  color-scheme:light;--bg:#fafbfd;--ink:#111827;--copy:#263248;
+  --muted:#536079;--links-idle:#34445e;--link:#234fc7;--line:#d5dce8;--blue:#315bda
+}
+.theme{position:relative;width:44px;height:44px;flex:none;display:grid;place-items:center;margin-inline:calc(10px - var(--gap)) -11px;border-radius:50%;color:var(--links-idle)}
+.theme input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer;z-index:1}
+.theme:focus-within{outline:2px solid var(--link);outline-offset:1px}
+.theme:has(input:focus:not(:focus-visible)){outline:none}
+.theme:hover{color:var(--link)}
+.theme i{font-size:19px;grid-area:1/1}
+.theme input:checked ~ .fa-sun,.theme input:not(:checked) ~ .fa-moon{opacity:0;transform:rotate(-50deg) scale(.55)}
+:root:has(#light-mode:checked) img:is([alt="University of Calcutta"],[alt="IIT Kharagpur"]){filter:brightness(0) saturate(100%) invert(14%) sepia(35%) saturate(970%) hue-rotate(180deg)}
+:root:has(#light-mode:checked) img[alt="University of Minnesota"]{background:#571424;border-radius:5px;padding:4px}
+@media(max-width:375px){nav{--gap:12px}.theme{margin-left:-10px}nav a[href^="mailto"]{width:34px}}
+@media(prefers-reduced-motion:no-preference){.theme i{transition:opacity .17s,transform .26s cubic-bezier(.2,.8,.22,1)}}
 </style>
 <script defer src="portfolio-navigation.js"></script>
 </head>
 <body>
 <nav aria-label="Main"><a class="about" href="#index">About</a><a class="cv" href="#cv">Résumé</a><a class="research" href="#research">Research</a><a href="mailto:agniva.ghosh@icloud.com" title="Email" aria-label="Email"><i aria-hidden="true" class="fas fa-envelope"></i><span>Email</span></a>
-</nav>
+<label class="theme" title="Switch between light and dark mode">
+<input type="checkbox" id="light-mode" role="switch" aria-label="Light mode" autocomplete="off">
+<i class="fas fa-sun" aria-hidden="true"></i><i class="fas fa-moon" aria-hidden="true"></i>
+</label></nav>
+<script>
+(() => {
+  const control = document.getElementById('light-mode');
+  const key = 'agniva-portfolio-theme';
+  const meta = document.querySelector('meta[name="theme-color"]');
+  function update() {
+    control.parentElement.title = control.checked ? 'Switch to dark mode' : 'Switch to light mode';
+    if (meta) meta.content = control.checked ? '#fafbfd' : '#0b0d11';
+  }
+  try { control.checked = localStorage.getItem(key) === 'light'; } catch {}
+  update();
+  control.addEventListener('change', () => {
+    update();
+    try { localStorage.setItem(key, control.checked ? 'light' : 'dark'); } catch {}
+  });
+})();
+</script>
 <main>
 <article id="index">
 <div class="intro">
@@ -186,13 +222,13 @@ article:focus{outline:none}
 <p>During my PhD, I used <a href="https://research.edm.uhasselt.be/~jori/grale2/index.html">GRALE</a> to reconstruct the cluster’s mass from the positions and redshifts of those images. This let me test where dark matter and visible galaxies follow different patterns.</p>
 <h2>Projects</h2><a class="project" href="#a370">Mapping dark matter in Abell 370 →</a><a class="project" href="#irtysh">Testing GRALE on simulated clusters →</a>
 <h2>Publications</h2>
-<div class="paper">Strong Lensing by Galaxy Clusters<span class="sub">Natarajan et al. · Space Science Reviews 220, 19 (2024)</span></div>
-<div class="paper">Free-Form and Hybrid Lens Models for SDSS J1004+4112: Substructure and Central Image Time Delay Constraints<span class="sub">Pererra et al. · MNRAS 527, 2639–2651 (2024)</span></div>
-<div class="paper">Model-Free Estimation of Cluster-Lens Properties: Center, Ellipticity, and Substructure<span class="sub">Lasko, Williams &amp; Ghosh · MNRAS 525, 5423–5436 (2023)</span></div>
-<div class="paper"><a href="https://arxiv.org/abs/2206.08584" target="_blank">An excursion into the core of the cluster lens Abell 1689</a><span class="sub">Ghosh et al. · MNRAS 525, 2519–2534 (2023)</span></div>
-<div class="paper"><a href="https://ui.adsabs.harvard.edu/abs/2021MNRAS.506.6144G/abstract" target="_blank">Further support for a trio of mass-to-light deviations in Abell 370: free-form GRALE lens inversion using BUFFALO strong lensing data</a><span class="sub">Ghosh et al. · MNRAS 506, 6144 (2021)</span></div>
-<div class="paper"><a href="https://ui.adsabs.harvard.edu/abs/2021MNRAS.506.1526M/abstract" target="_blank">Exotic Image Formation in Strong Gravitational Lensing by Clusters of Galaxies -- II: Uncertainties</a><span class="sub">Meena et al. · MNRAS 506, 1526 (2021)</span></div>
-<div class="paper"><a href="https://ui.adsabs.harvard.edu/abs/2020MNRAS.494.3998G/abstract" target="_blank">Free-form GRALE lens inversion of galaxy clusters with up to 1000 multiple images</a><span class="sub">Ghosh et al. · MNRAS 494, 3998 (2020)</span></div>
+<div class="paper"><a href="https://doi.org/10.1007/s11214-024-01051-8" target="_blank" rel="noopener">Strong Lensing by Galaxy Clusters</a><span class="sub">Natarajan et al. · Space Science Reviews 220, 19 (2024)</span></div>
+<div class="paper"><a href="https://doi.org/10.1093/mnras/stad3366" target="_blank" rel="noopener">Free-form and hybrid lens models for SDSS J1004+4112: substructure and central image time delay constraints</a><span class="sub">Perera et al. · MNRAS 527, 2639–2651 (2024)</span></div>
+<div class="paper"><a href="https://doi.org/10.1093/mnras/stad2622" target="_blank" rel="noopener">What multiple images say about the large-scale mass maps of galaxy clusters</a><span class="sub">Lasko, Williams &amp; Ghosh · MNRAS 525, 5423–5436 (2023)</span></div>
+<div class="paper"><a href="https://doi.org/10.1093/mnras/stad2418" target="_blank" rel="noopener">An excursion into the core of the cluster lens Abell 1689</a><span class="sub">Ghosh et al. · MNRAS 525, 2519–2534 (2023)</span></div>
+<div class="paper"><a href="https://doi.org/10.1093/mnras/stab1196" target="_blank" rel="noopener">Further support for a trio of mass-to-light deviations in Abell 370: free-form GRALE lens inversion using BUFFALO strong lensing data</a><span class="sub">Ghosh et al. · MNRAS 506, 6144–6158 (2021)</span></div>
+<div class="paper"><a href="https://doi.org/10.1093/mnras/stab1807" target="_blank" rel="noopener">Exotic image formation in strong gravitational lensing by clusters of galaxies – II. Uncertainties</a><span class="sub">Meena et al. · MNRAS 506, 1526–1539 (2021)</span></div>
+<div class="paper"><a href="https://doi.org/10.1093/mnras/staa962" target="_blank" rel="noopener">Free-form GRALE lens inversion of galaxy clusters with up to 1000 multiple images</a><span class="sub">Ghosh et al. · MNRAS 494, 3998–4014 (2020)</span></div>
 <div class="profiles"><a href="https://scholar.google.com/citations?hl=en&amp;user=o9MhZnsAAAAJ"><i aria-hidden="true" class="ai ai-google-scholar-square"></i>Google Scholar</a><a href="https://orcid.org/0000-0001-5110-5433"><i aria-hidden="true" class="ai ai-orcid-square"></i>ORCID</a><a href="https://arxiv.org/search/?query=agniva+ghosh&searchtype=all&source=header"><i aria-hidden="true" class="ai ai-arxiv-square"></i>arXiv</a><a href="https://ui.adsabs.harvard.edu/search/q=orcid%3A0000-0001-5110-5433&sort=date%20desc%2C%20bibcode%20desc&p_=0"><i aria-hidden="true" class="ai ai-ads-square"></i>NASA ADS</a><a href="https://www.researchgate.net/profile/Agniva_Ghosh2"><i aria-hidden="true" class="ai ai-researchgate-square"></i>ResearchGate</a></div>
 </article>
 <article id="a370"><a class="back" href="#research">← Research</a>
@@ -202,7 +238,7 @@ article:focus{outline:none}
 <figure><img src="images/A370.png" alt="Reconstructed mass distribution of Abell 370" width="563"><figcaption>Mass map of Abell 370 reconstructed with GRALE.</figcaption>
 </figure>
 <p>We also found a possible concentration of dark matter east of the cluster and evidence for a north–south filament. Only about half of the reconstructions recovered these features, making them less certain than the northern offset.</p>
-<p><a href="https://ui.adsabs.harvard.edu/abs/2021MNRAS.506.6144G/abstract">Read the paper · Ghosh et al. (2021) ↗</a></p>
+<p><a href="https://doi.org/10.1093/mnras/stab1196">Read the paper · Ghosh et al. (2021) ↗</a></p>
 </article>
 <article id="irtysh"><a class="back" href="#research">← Research</a>
 <h1>Testing GRALE on simulated clusters</h1>
@@ -211,8 +247,9 @@ article:focus{outline:none}
 <figure><img src="images/thist.png" alt="Histograms comparing reconstructed time delays with their true values" width="720"><figcaption>Ratios of reconstructed to true time delays in the simulated clusters.</figcaption>
 </figure>
 <p>The maps improved even as the positional error increased from 0.11 to 0.28 arcseconds. This suggests that image positions alone can be misleading when judging a mass map.</p>
-<p><a href="https://arxiv.org/abs/2004.01724">Read the paper · Ghosh et al. (2020) ↗</a></p>
+<p><a href="https://doi.org/10.1093/mnras/staa962">Read the paper · Ghosh et al. (2020) ↗</a></p>
 </article>
 </main>
 </body>
 </html>
+
