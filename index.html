@@ -5,48 +5,39 @@
 <link rel="stylesheet" href="assets/css/fontawesome-all.min.css">
 <link rel="stylesheet" href="assets/css/css/academicons.min.css">
 <meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#0b0d11">
+<meta name="theme-color" content="#000000">
 <style>
 *{box-sizing:border-box}
-:root{color-scheme:dark;--bg:#0b0d11;--ink:#fafafa;--copy:#dfe2e9;--links-idle:#c5c9d1;--blue:#4169e1;--link:#87a6ff;--line:#292d36;--muted:#a7afbf;background:var(--bg);color:var(--ink);font:18px/1.6 Helvetica,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
-body{margin:auto;width:min(740px,88%)}
+:root{color-scheme:dark;--bg:#000;--ink:#f5f5f7;--copy:#c6c6ca;--links-idle:#c7c7cc;--blue:#507bff;--link:#80a5ff;--line:#303033;--muted:#a1a1a6;--glass:rgba(0,0,0,.84);background:var(--bg);color:var(--ink);font:18px/1.55 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:-.012em;-webkit-font-smoothing:antialiased}
+body{margin:auto;width:min(860px,89%)}
 a{color:var(--link);text-decoration:none;text-underline-offset:4px}
 a:hover{color:var(--ink);text-decoration:underline}
 :focus-visible{outline:2px solid var(--link);outline-offset:5px}
-nav{display:flex;gap:clamp(16px,4vw,36px);align-items:center;position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:2;font-size:16px}
-nav a{color:var(--links-idle);padding:23px 0 20px;border-bottom:3px solid transparent}
+nav{display:flex;gap:clamp(16px,4vw,36px);align-items:center;position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:2;font-size:15px;letter-spacing:-.012em}
+nav a{color:var(--links-idle);padding:18px 0 16px;border-bottom:3px solid transparent}
 nav a[href^="mailto"]{margin-left:auto;display:flex;align-items:center;gap:9px}
 nav i{font-size:17px}
 nav a:hover,body:not(:has(article:target)) .about,body:has(#index:target) .about,body:has(#cv:target) .cv,body:has(:is(#research,#a370,#irtysh):target) .research{color:var(--ink);text-decoration:none}
-article{display:none;scroll-margin-top:76px;padding:clamp(44px,8vh,86px) 0 80px;overflow-wrap:anywhere}
-article:target,body:not(:has(article:target)) #index{display:block}
+article{display:none;scroll-margin-top:62px;padding:clamp(42px,6.8vh,76px) 0 88px;max-width:688px;margin-inline:auto;overflow-wrap:anywhere}
+:root:not(.enhanced) article:target,:root:not(.enhanced) body:not(:has(article:target)) #index{display:block}
 h1,h2,h3,p,figure,ul{margin:0}
 h1,h2,h3{line-height:1.12;letter-spacing:-.039em;text-wrap:balance}
-h1{font-size:clamp(36px,6vw,54px);margin-bottom:30px}
-h2,summary{font-size:24px;font-weight:bold;letter-spacing:-.025em;border-top:1px solid var(--line);padding-top:26px;margin:42px 0 20px}
-h3{font-size:19px;letter-spacing:-.015em;margin:8px 0 10px}
+h1{font-size:clamp(38px,6vw,60px);margin-bottom:40px;letter-spacing:-.048em;line-height:1.05}
+h2,summary{font-size:clamp(24px,3vw,29px);font-weight:600;letter-spacing:-.025em;border-top:1px solid var(--line);padding-top:26px;margin:48px 0 20px}
+h3{font-size:21px;letter-spacing:-.025em;margin:6px 0 10px}
 p,li{color:var(--copy)}
 p+p,p+ul,ul+p{margin-top:18px}
 li+li{margin-top:10px}
 ul{padding-left:20px}
 li::marker{color:var(--link)}
 small,figcaption,.sub{display:block;font-size:15px;line-height:1.5;color:var(--muted)}
-small{margin-top:28px}
+small{margin-top:32px;font-size:14px;font-weight:500}
 strong,b{color:var(--ink)}
-.intro{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:36px}
-.intro img{width:clamp(100px,20vw,148px);aspect-ratio:1;border-radius:50%;object-fit:cover}
-.intro h1{font-size:clamp(36px,7.2vw,68px);letter-spacing:-.06em;margin:0 0 12px}
-.intro p{font-size:clamp(18px,2.7vw,23px);color:var(--ink);line-height:1.3;letter-spacing:-.02em}
-.intro .sub{margin-top:8px}
-#index{padding-top:clamp(64px,12vh,144px)}
-#index>p{font-size:clamp(18px,2.5vw,21px);line-height:1.58;letter-spacing:-.012em;max-width:62ch;text-wrap:pretty}
 .profiles{display:flex;flex-wrap:wrap;gap:4px 26px;margin-top:34px;padding-top:16px;border-top:1px solid var(--line)}
 .profiles a,.degree{display:flex;align-items:center;gap:9px;font-size:16px;min-height:44px;color:var(--ink)}
 .profiles i{font-size:22px;color:var(--link)}
 .profiles a:hover{color:var(--link)}
 .degree{gap:16px;margin:18px 0;font-size:17px}
-.degree img{width:48px;height:48px;padding:1px;background:transparent;object-fit:contain;border-radius:6px}
-.degree a{flex:none;display:flex}
 summary{cursor:pointer;list-style:none;margin:0;padding:18px 0;font-size:19px}
 summary::-webkit-details-marker{display:none}
 summary::after{float:right;content:"+";color:var(--link)}
@@ -55,18 +46,18 @@ details[open]{padding-bottom:25px}
 details:first-of-type{margin-top:38px}
 #cv .jump{display:inline-block;margin-top:28px}
 .project{display:block;padding:10px 0}
-.paper{padding:16px 0;border-bottom:1px solid var(--line);line-height:1.4}
+.paper{padding:21px 0;border-bottom:1px solid var(--line);line-height:1.4}
 .paper .sub{margin-top:5px}
 .back{display:inline-block;font-size:16px;margin-bottom:24px}
 figure{margin:30px 0}
 figure img{display:block;max-width:100%;height:auto;background:white}
 figcaption{margin-top:10px}
-@media(max-width:600px){:root{font-size:17px}nav{font-size:15px;gap:20px}nav a{padding:17px 0 14px}nav a span{display:none}nav a[href^="mailto"]{justify-content:center;width:38px}.intro{align-items:flex-start;margin-bottom:28px;gap:8px}.intro img{width:21vw}.intro .sub{font-size:14px}.profiles{gap:0 16px}.profiles a{font-size:14px;gap:6px}.profiles i{font-size:18px}#index{padding-top:52px}.degree{flex-wrap:wrap;gap:10px}.degree div{flex:1;min-width:150px}}
-@media(max-width:375px){.intro h1{font-size:32px}.intro p{font-size:16px}nav{gap:15px}.profiles{gap:0 12px}}
+@media(max-width:600px){:root{font-size:17px}nav{font-size:15px;gap:20px}nav a{padding:17px 0 14px}nav a span{display:none}nav a[href^="mailto"]{justify-content:center;width:38px}.profiles{gap:0 16px}.profiles a{font-size:14px;gap:6px}.profiles i{font-size:18px}.degree{flex-wrap:wrap;gap:10px}.degree div{flex:1;min-width:150px}}
+@media(max-width:375px){nav{gap:15px}.profiles{gap:0 12px}}
 nav{--gap:clamp(16px,4vw,36px);gap:var(--gap);--about:2.61em;--cv:3.56em;--research:4.23em;--at:0px;--size:var(--about)}
 @media(max-width:600px){nav{--gap:20px}}
 @media(max-width:375px){nav{--gap:15px}}
-nav::after{content:"";pointer-events:none;position:absolute;bottom:0;left:0;height:3px;width:var(--size);background:var(--blue);border-radius:3px;transform:translateX(var(--at))}
+nav::after{content:"";pointer-events:none;position:absolute;bottom:0;left:0;height:2px;width:var(--size);background:var(--blue);border-radius:3px;transform:translateX(var(--at))}
 body:has(#cv:target) nav{--at:calc(var(--about) + var(--gap));--size:var(--cv)}
 body:has(:is(#research,#a370,#irtysh):target) nav{--at:calc(var(--about) + var(--cv) + var(--gap) * 2);--size:var(--research)}
 nav a{position:relative}
@@ -75,12 +66,12 @@ nav a:active{color:var(--link)}
 main{overflow-x:clip;overflow-clip-margin:9px}
 article:focus{outline:none}
 @media(prefers-reduced-motion:no-preference){
-  nav::after{transition:transform 355ms cubic-bezier(.2,.85,.21,1),width 275ms cubic-bezier(.22,.8,.25,1)}
+
   a{transition:color 150ms ease}
   nav a{transition:color 150ms ease,transform 160ms ease}
   nav a:active{transform:translateY(1px)}
-  article{animation:reveal 270ms cubic-bezier(.19,.8,.23,1)}
-  @keyframes reveal{from{opacity:0;transform:translateY(6px)}}
+
+
   .enhanced article{animation:none}
   .project,.back,.profiles i{transition:transform 220ms cubic-bezier(.2,.8,.2,1),color 160ms}
   @media(hover:hover){
@@ -90,19 +81,11 @@ article:focus{outline:none}
   }
 }
 
-#index{padding-top:clamp(38px,7vh,76px)}
-#index>p{font-size:clamp(17px,2vw,19px);line-height:1.55;max-width:none}
-#index>p+p{margin-top:16px}
-.schools{display:flex;align-items:center;gap:clamp(10px,2vw,16px);margin:26px 0 0}
-.schools a{display:flex;background:transparent;border-radius:6px;padding:3px}
-.schools img{display:block;object-fit:contain;width:clamp(42px,11vw,54px);height:clamp(42px,11vw,54px)}
-.schools a:first-child img{width:clamp(60px,16vw,76px)}
-.schools a:hover{box-shadow:0 0 0 2px var(--blue)}
-#index .profiles{margin-top:26px}
+#index .profiles{justify-content:center;margin-top:36px;padding-top:22px}
 
 :root:has(#light-mode:checked){
-  color-scheme:light;--bg:#fafbfd;--ink:#111827;--copy:#263248;
-  --muted:#536079;--links-idle:#34445e;--link:#234fc7;--line:#d5dce8;--blue:#315bda
+  color-scheme:light;--bg:#fff;--ink:#1d1d1f;--copy:#424245;--glass:rgba(255,255,255,.84);
+  --muted:#68686e;--links-idle:#47474c;--link:#2255ce;--line:#dedee3;--blue:#315bda
 }
 .theme{position:relative;width:44px;height:44px;flex:none;display:grid;place-items:center;margin-inline:calc(10px - var(--gap)) -11px;border-radius:50%;color:var(--links-idle)}
 .theme input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer;z-index:1}
@@ -112,11 +95,89 @@ article:focus{outline:none}
 .theme i{font-size:19px;grid-area:1/1}
 .theme input:checked ~ .fa-sun,.theme input:not(:checked) ~ .fa-moon{opacity:0;transform:rotate(-50deg) scale(.55)}
 :root:has(#light-mode:checked) img:is([alt="University of Calcutta"],[alt="IIT Kharagpur"]){filter:brightness(0) saturate(100%) invert(14%) sepia(35%) saturate(970%) hue-rotate(180deg)}
-:root:has(#light-mode:checked) img[alt="University of Minnesota"]{background:#571424;border-radius:5px;padding:4px}
 @media(max-width:375px){nav{--gap:12px}.theme{margin-left:-10px}nav a[href^="mailto"]{width:34px}}
 @media(prefers-reduced-motion:no-preference){.theme i{transition:opacity .17s,transform .26s cubic-bezier(.2,.8,.22,1)}}
+
+
+.company{display:flex;align-items:center;gap:16px}
+.metrics{display:flex;align-items:center;width:fit-content;margin:12px auto 0;font-size:15px;color:var(--muted);line-height:1.2}
+.metrics span{display:inline-flex;align-items:baseline;gap:8px;white-space:nowrap}
+.metrics span+span{margin-left:20px;padding-left:20px;border-left:1px solid var(--line)}
+.metrics b{color:var(--link);font-weight:600;letter-spacing:-.04em;font-size:26px;font-variant-numeric:tabular-nums}
+.metrics:hover{text-decoration:none}
+@media(max-width:600px){.metrics{font-size:14px;margin-top:8px}.metrics b{font-size:22px}}
+@media(max-width:355px){#index .profiles{gap:0 10px}#index .profiles a{gap:4px;font-size:13px}#index .profiles i{font-size:16px}}
+ 
+@supports ((backdrop-filter:blur(18px)) or (-webkit-backdrop-filter:blur(18px))){
+ nav{background:var(--glass);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
+}
+.intro{text-align:center;margin-bottom:clamp(38px,5.5vh,60px)}
+.intro img{display:block;object-fit:cover;width:clamp(108px,15vw,144px);height:auto;aspect-ratio:1;border-radius:50%;margin:0 auto clamp(22px,3vh,30px)}
+.intro h1{font-size:clamp(42px,8.7vw,76px);line-height:1.04;letter-spacing:-.055em;font-weight:700;margin:0}
+.intro p{font-size:clamp(19px,3vw,25px);font-weight:500;line-height:1.28;letter-spacing:-.024em;margin-top:13px;color:var(--ink)}
+.intro .sub{font-size:16px;margin-top:6px}
+#index>p{font-size:clamp(17px,2.3vw,19px);line-height:1.57;text-wrap:pretty}
+#index>p:first-of-type{color:var(--ink)}
+.paper a{font-weight:500}
+.paper .sub{margin-top:7px}
+article p,article li{text-wrap:pretty}
+@media(max-width:600px){
+  #index .profiles{padding-top:16px;margin-top:28px}
+  .intro .sub{font-size:15px}
+  article{padding-bottom:56px}
+  h1{margin-bottom:28px}
+  .company{gap:12px}
+  nav{font-size:14px}
+}
+@media(max-width:360px){.intro h1{font-size:40px}}
+
+:root{--tile:#1c1c1e;--tile-edge:rgba(255,255,255,.055);--tile-hover:#29292c}
+:root:has(#light-mode:checked){--tile:#f2f2f4;--tile-edge:rgba(0,0,0,.035);--tile-hover:#e8e8ed}
+.schools{display:flex;align-items:center;justify-content:center;margin:38px 0 0;gap:clamp(6px,2.35vw,16px)}
+.schools a,.degree a,.company .mark{
+  display:grid;grid-template:minmax(0,1fr) / minmax(0,1fr);place-items:center;flex:none;
+  width:var(--logo-size);height:var(--logo-size);border-radius:23%;
+  background:var(--tile);box-shadow:inset 0 0 0 1px var(--tile-edge);isolation:isolate
+}
+.schools a{--logo-size:clamp(44px,15.6vw,76px)}
+.degree a,.company .mark{--logo-size:clamp(44px,12vw,56px)}
+:is(.schools a,.degree a,.company .mark) :is(img,svg){
+  display:block;width:68%;height:68%;object-fit:contain
+}
+:is(.schools a,.degree a,.company .mark) .minnesota{width:77%;height:77%}
+:is(.schools a,.company .mark) svg{width:61%;height:61%}
+.company .mark .isi-logo{mix-blend-mode:screen;filter:grayscale(1) invert(1) brightness(1.3);font-size:12px}
+:root:has(#light-mode:checked) .company .mark .isi-logo{mix-blend-mode:multiply;filter:none}
+:root:has(#light-mode:checked) .minnesota{filter:brightness(0) saturate(100%) invert(9%) sepia(74%) saturate(2600%) hue-rotate(315deg) brightness(90%)}
+@media (hover:hover){.schools a:hover,.degree a:hover{background:var(--tile-hover)}}
+@media (prefers-reduced-motion:no-preference){
+ .schools a,.degree a{transition:background-color .2s ease,transform .22s ease}
+ @media (hover:hover){.schools a:hover,.degree a:hover{transform:translateY(-2px)}}
+}
+@media(max-width:600px){.schools{margin-top:28px}}
+@media(max-width:360px){.degree{gap:8px}.degree div{min-width:130px}}
+
+/* Native hash links work even if scripts are unavailable. */
+.enhanced main article:not(.current):not(.leaving){display:none}
+.enhanced main article.current{display:block}
+.enhanced main article.leaving{
+  display:block;position:fixed;top:var(--previous-top);left:0;right:0;
+  width:min(860px,89%);margin-inline:auto;pointer-events:none;user-select:none;
+}
+
+@media (prefers-reduced-motion:no-preference){
+  nav::after{transition:transform 405ms cubic-bezier(.21,.83,.17,1),width 330ms cubic-bezier(.27,.8,.19,1)}
+  nav a:active{transform:scale(.965)}
+  @keyframes arrive{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes glide{from{opacity:0;transform:translateX(var(--entry,22px))}to{opacity:1;transform:translateX(0)}}
+  :root:not(.enhanced) main article:target{animation:glide 400ms cubic-bezier(.18,.76,.19,1)}
+  #index:target{--entry:-22px}
+  body:not(:has(article:target)) .intro img{animation:arrive 470ms cubic-bezier(.2,.78,.17,1) backwards}
+  body:not(:has(article:target)) .intro h1{animation:arrive 480ms 55ms cubic-bezier(.2,.78,.17,1) backwards}
+  body:not(:has(article:target)) .intro :is(p,.sub){animation:arrive 480ms 100ms cubic-bezier(.2,.78,.17,1) backwards}
+}
 </style>
-<script defer src="portfolio-navigation.js"></script>
+<script defer src="portfolio-navigation.js?v=3"></script>
 </head>
 <body>
 <nav aria-label="Main"><a class="about" href="#index">About</a><a class="cv" href="#cv">Résumé</a><a class="research" href="#research">Research</a><a href="mailto:agniva.ghosh@icloud.com" title="Email" aria-label="Email"><i aria-hidden="true" class="fas fa-envelope"></i><span>Email</span></a>
@@ -131,7 +192,7 @@ article:focus{outline:none}
   const meta = document.querySelector('meta[name="theme-color"]');
   function update() {
     control.parentElement.title = control.checked ? 'Switch to dark mode' : 'Switch to light mode';
-    if (meta) meta.content = control.checked ? '#fafbfd' : '#0b0d11';
+    if (meta) meta.content = control.checked ? '#ffffff' : '#000000';
   }
   try { control.checked = localStorage.getItem(key) === 'light'; } catch {}
   update();
@@ -143,21 +204,21 @@ article:focus{outline:none}
 </script>
 <main>
 <article id="index">
-<div class="intro">
-<div>
+<header class="intro"><img src="images/dp.jpg" alt="Agniva Ghosh"><div>
 <h1>Agniva Ghosh</h1>
-<p>Lead Data Scientist at Target</p><span class="sub">Minneapolis, Minnesota</span></div><img src="images/dp.jpg" alt="Agniva Ghosh"></div>
+<p>Lead Data Scientist at Target</p><span class="sub">Minneapolis, Minnesota</span></div></header>
 <p>I’m Agniva (<span lang="bn">অগ্নিভ</span> in Bengali, pronounced “og-nee-vo”). Welcome to my personal webpage.</p>
 <p>I’m a data science professional with extensive experience in programming, statistics and mathematical modeling. I have a strong background in computational astrophysics, object-oriented programming, predictive analytics, big data processing, distributed computing, numerical optimization and machine learning.</p>
 <p>I currently work as a Lead Data Scientist at Target Corporation.</p>
 <p>I earned my PhD in Physics at the University of Minnesota Twin Cities. My <a href="#research">doctoral research in astrophysics</a> focused on mapping mass distributions in clusters of galaxies using free-form numerical optimization techniques such as genetic algorithms.</p>
 <p>Before that, I earned my master’s in physics from the Indian Institute of Technology Kharagpur and my bachelor’s in physics from Serampore College, University of Calcutta.</p>
-<div class="schools" role="group" aria-label="Universities and colleges"><a href="https://cse.umn.edu/physics"><img src="images/umn.png" alt="University of Minnesota"></a><a href="http://www.iitkgp.ac.in/department/PH"><img src="images/kgp.png" alt="IIT Kharagpur"></a><a href="http://seramporecollege.org/a-s-c/departments/department-physics/"><img src="images/g344.png" alt="Serampore College"></a><a href="https://www.caluniv.ac.in/"><img src="images/ucal.png" alt="University of Calcutta"></a></div>
+<div class="schools" role="group" aria-label="Education and employer"><a class="target" href="https://corporate.target.com/" aria-label="Target Corporation" title="Target Corporation"><svg aria-hidden="true" width="48" height="48" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"><circle cx="30" cy="30" r="25" fill="none" stroke="#cc0000" stroke-width="10"/><circle cx="30" cy="30" r="10" fill="#cc0000"/></svg></a><a href="https://cse.umn.edu/physics"><img class="minnesota" src="images/umn.png" alt="University of Minnesota"></a><a href="http://www.iitkgp.ac.in/department/PH"><img src="images/kgp.png" alt="IIT Kharagpur"></a><a href="http://seramporecollege.org/a-s-c/departments/department-physics/"><img src="images/g344.png" alt="Serampore College"></a><a href="https://www.caluniv.ac.in/"><img src="images/ucal.png" alt="University of Calcutta"></a></div>
 <div class="profiles"><a href="https://github.com/agniva-ghosh" title="GitHub" aria-label="GitHub"><i aria-hidden="true" class="fab fa-github"></i>GitHub</a><a href="https://www.linkedin.com/in/agnivaghosh/" title="LinkedIn" aria-label="LinkedIn"><i aria-hidden="true" class="fab fa-linkedin"></i>LinkedIn</a><a href="https://scholar.google.com/citations?hl=en&amp;user=o9MhZnsAAAAJ"><i aria-hidden="true" class="ai ai-google-scholar-square"></i>Google Scholar</a></div>
+<a class="metrics" href="https://scholar.google.com/citations?hl=en&amp;user=o9MhZnsAAAAJ" aria-label="Google Scholar, 182 citations, h-index 6, December 16, 2026" title="Citation snapshot · December 16, 2026"><span><b>182</b> citations</span><span><b>6</b> h-index</span></a>
 </article>
 <article id="cv">
 <h1>Résumé</h1>
-<h2 style="margin-top:0;border:0;padding:0">Target</h2>
+<h2 class="company" style="margin-top:0;border:0;padding:0"><span class="mark" aria-hidden="true"><svg aria-hidden="true" width="48" height="48" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"><circle cx="30" cy="30" r="25" fill="none" stroke="#cc0000" stroke-width="10"/><circle cx="30" cy="30" r="10" fill="#cc0000"/></svg></span><span>Target</span></h2>
 <small>June 2025 – Present</small>
 <h3>Lead Data Scientist</h3>
 <p>On the Enterprise Forecasting Engine team, I lead projects that help sales and operations teams plan labor. We build time series forecasts on Vertex AI using statistical models, tree-based methods and neural networks.</p>
@@ -170,17 +231,17 @@ article:focus{outline:none}
 <small>June – August 2022</small>
 <h3>AI and Data Scientist Intern</h3>
 <p>Developed a shipping cost optimization model for online orders with <b>$1.2 million in projected annual savings</b>. Processed order data with pandas, Hive and PySpark.</p>
-<h2>University of Minnesota</h2>
+<h2 class="company"><span class="mark" aria-hidden="true"><img class="minnesota" src="images/umn.png" alt=""></span><span>University of Minnesota</span></h2>
 <small>August 2017 – December 2022</small>
 <h3>Graduate researcher and teaching assistant</h3>
 <p>I used Hubble and James Webb Space Telescope observations and multi-objective genetic algorithms to reconstruct galaxy cluster mass maps. I built statistical tools to compare models and produced public data products for NASA.</p>
 <p>I taught physics tutorials and labs and coordinated assignments for eight or more teaching assistants as head TA.</p>
-<h2>Indian Statistical Institute, Kolkata</h2>
+<h2 class="company"><span class="mark" aria-hidden="true"><img src="https://isiadms3public.s3.ap-south-1.amazonaws.com/images/isilogo.png" class="isi-logo" alt="ISI" referrerpolicy="no-referrer"></span><span>Indian Statistical Institute, Kolkata</span></h2>
 <small>February – May 2017</small>
 <h3>Research Intern</h3>
 <p>Studied models of inflation in the early universe for the project <i>Quest for Dark Matter and Inflation</i>.</p>
 <h2>Education</h2>
-<div class="degree"><a href="https://cse.umn.edu/physics"><img src="images/umn.png" alt="University of Minnesota"></a>
+<div class="degree"><a href="https://cse.umn.edu/physics"><img class="minnesota" src="images/umn.png" alt="University of Minnesota"></a>
 <div>PhD in Physics<span class="sub">University of Minnesota Twin Cities · 2022</span></div></div>
 <div class="degree"><a href="http://www.iitkgp.ac.in/department/PH"><img src="images/kgp.png" alt="IIT Kharagpur"></a>
 <div>MSc in Physics<span class="sub">IIT Kharagpur · 2016</span></div></div>
@@ -252,4 +313,5 @@ article:focus{outline:none}
 </main>
 </body>
 </html>
+
 
