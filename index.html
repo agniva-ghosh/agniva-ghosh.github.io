@@ -4,7 +4,102 @@
 <link rel="icon" href="files/favicon.ico">
 <link rel="stylesheet" href="assets/css/fontawesome-all.min.css">
 <link rel="stylesheet" href="assets/css/css/academicons.min.css">
-<link rel="stylesheet" href="portfolio.css">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b0d11">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--blue:#4169e1;--link:#87a6ff;--line:#292d36;--muted:#a7afbf;background:#0b0d11;color:#fafafa;font:18px/1.6 Helvetica,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+body{margin:auto;width:min(740px,88%)}
+a{color:var(--link);text-decoration:none;text-underline-offset:4px}
+a:hover{color:white;text-decoration:underline}
+:focus-visible{outline:2px solid var(--link);outline-offset:5px}
+nav{display:flex;gap:clamp(16px,4vw,36px);align-items:center;position:sticky;top:0;background:#0b0d11;border-bottom:1px solid var(--line);z-index:2;font-size:16px}
+nav a{color:#c5c9d1;padding:23px 0 20px;border-bottom:3px solid transparent}
+nav a:last-child{margin-left:auto;display:flex;align-items:center;gap:9px}
+nav i{font-size:17px}
+nav a:hover,body:not(:has(article:target)) .about,body:has(#index:target) .about,body:has(#cv:target) .cv,body:has(:is(#research,#a370,#irtysh):target) .research{color:white;text-decoration:none}
+article{display:none;scroll-margin-top:76px;padding:clamp(44px,8vh,86px) 0 80px;overflow-wrap:anywhere}
+article:target,body:not(:has(article:target)) #index{display:block}
+h1,h2,h3,p,figure,ul{margin:0}
+h1,h2,h3{line-height:1.12;letter-spacing:-.039em;text-wrap:balance}
+h1{font-size:clamp(36px,6vw,54px);margin-bottom:30px}
+h2,summary{font-size:24px;font-weight:bold;letter-spacing:-.025em;border-top:1px solid var(--line);padding-top:26px;margin:42px 0 20px}
+h3{font-size:19px;letter-spacing:-.015em;margin:8px 0 10px}
+p,li{color:#dfe2e9}
+p+p,p+ul,ul+p{margin-top:18px}
+li+li{margin-top:10px}
+ul{padding-left:20px}
+li::marker{color:var(--link)}
+small,figcaption,.sub{display:block;font-size:15px;line-height:1.5;color:var(--muted)}
+small{margin-top:28px}
+strong,b{color:#fff}
+.intro{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:36px}
+.intro img{width:clamp(100px,20vw,148px);aspect-ratio:1;border-radius:50%;object-fit:cover}
+.intro h1{font-size:clamp(36px,7.2vw,68px);letter-spacing:-.06em;margin:0 0 12px}
+.intro p{font-size:clamp(18px,2.7vw,23px);color:#fff;line-height:1.3;letter-spacing:-.02em}
+.intro .sub{margin-top:8px}
+#index{padding-top:clamp(64px,12vh,144px)}
+#index>p{font-size:clamp(18px,2.5vw,21px);line-height:1.58;letter-spacing:-.012em;max-width:62ch;text-wrap:pretty}
+.profiles{display:flex;flex-wrap:wrap;gap:4px 26px;margin-top:34px;padding-top:16px;border-top:1px solid var(--line)}
+.profiles a,.degree{display:flex;align-items:center;gap:9px;font-size:16px;min-height:44px;color:#f4f6fa}
+.profiles i{font-size:22px;color:var(--link)}
+.profiles a:hover{color:var(--link)}
+.degree{gap:16px;margin:18px 0;font-size:17px}
+.degree img{width:48px;height:48px;padding:1px;background:transparent;object-fit:contain;border-radius:6px}
+.degree a{flex:none;display:flex}
+summary{cursor:pointer;list-style:none;margin:0;padding:18px 0;font-size:19px}
+summary::-webkit-details-marker{display:none}
+summary::after{float:right;content:"+";color:var(--link)}
+details[open]>summary::after{content:"−"}
+details[open]{padding-bottom:25px}
+details:first-of-type{margin-top:38px}
+#cv .jump{display:inline-block;margin-top:28px}
+.project{display:block;padding:10px 0}
+.paper{padding:16px 0;border-bottom:1px solid var(--line);line-height:1.4}
+.paper .sub{margin-top:5px}
+.back{display:inline-block;font-size:16px;margin-bottom:24px}
+figure{margin:30px 0}
+figure img{display:block;max-width:100%;height:auto;background:white}
+figcaption{margin-top:10px}
+@media(max-width:600px){:root{font-size:17px}nav{font-size:15px;gap:20px}nav a{padding:17px 0 14px}nav a span{display:none}nav a:last-child{justify-content:center;width:38px}.intro{align-items:flex-start;margin-bottom:28px;gap:8px}.intro img{width:21vw}.intro .sub{font-size:14px}.profiles{gap:0 16px}.profiles a{font-size:14px;gap:6px}.profiles i{font-size:18px}#index{padding-top:52px}.degree{flex-wrap:wrap;gap:10px}.degree div{flex:1;min-width:150px}}
+@media(max-width:375px){.intro h1{font-size:32px}.intro p{font-size:16px}nav{gap:15px}.profiles{gap:0 12px}}
+nav{--gap:clamp(16px,4vw,36px);gap:var(--gap);--about:2.61em;--cv:3.56em;--research:4.23em;--at:0px;--size:var(--about)}
+@media(max-width:600px){nav{--gap:20px}}
+@media(max-width:375px){nav{--gap:15px}}
+nav::after{content:"";pointer-events:none;position:absolute;bottom:0;left:0;height:3px;width:var(--size);background:var(--blue);border-radius:3px;transform:translateX(var(--at))}
+body:has(#cv:target) nav{--at:calc(var(--about) + var(--gap));--size:var(--cv)}
+body:has(:is(#research,#a370,#irtysh):target) nav{--at:calc(var(--about) + var(--cv) + var(--gap) * 2);--size:var(--research)}
+nav a{position:relative}
+nav a:hover{color:#fff;text-decoration:none}
+nav a:active{color:var(--link)}
+main{overflow-x:clip;overflow-clip-margin:9px}
+article:focus{outline:none}
+@media(prefers-reduced-motion:no-preference){
+  nav::after{transition:transform 355ms cubic-bezier(.2,.85,.21,1),width 275ms cubic-bezier(.22,.8,.25,1)}
+  a{transition:color 150ms ease}
+  nav a{transition:color 150ms ease,transform 160ms ease}
+  nav a:active{transform:translateY(1px)}
+  article{animation:reveal 270ms cubic-bezier(.19,.8,.23,1)}
+  @keyframes reveal{from{opacity:0;transform:translateY(6px)}}
+  .enhanced article{animation:none}
+  .project,.back,.profiles i{transition:transform 220ms cubic-bezier(.2,.8,.2,1),color 160ms}
+  @media(hover:hover){
+    .project:hover{transform:translateX(4px)}
+    .back:hover{transform:translateX(-4px)}
+    .profiles a:hover i{transform:translateY(-2px)}
+  }
+}
+
+#index{padding-top:clamp(38px,7vh,76px)}
+#index>p{font-size:clamp(17px,2vw,19px);line-height:1.55;max-width:none}
+#index>p+p{margin-top:16px}
+.schools{display:flex;align-items:center;gap:clamp(10px,2vw,16px);margin:26px 0 0}
+.schools a{display:flex;background:transparent;border-radius:6px;padding:3px}
+.schools img{display:block;object-fit:contain;width:clamp(42px,11vw,54px);height:clamp(42px,11vw,54px)}
+.schools a:first-child img{width:clamp(60px,16vw,76px)}
+.schools a:hover{box-shadow:0 0 0 2px var(--blue)}
+#index .profiles{margin-top:26px}
+</style>
 <script defer src="portfolio-navigation.js"></script>
 </head>
 <body>
